@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heaven — вайб кодинг</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#d6e8ff; --cloud:#f6f9ff; --ink:#14213d; --muted:#4a5878; --sun:#ffb347; --deep:#2b4c9b; --card:#ffffff; --line:#b9cdee;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--sky:#1a2a52; --cloud:#0f1830; --ink:#eef3ff; --muted:#a3b2d6; --sun:#ffc46b; --deep:#8fb0ff; --card:#17223f; --line:#2c3d6b;}
+}
+:root[data-theme="dark"]{--sky:#1a2a52; --cloud:#0f1830; --ink:#eef3ff; --muted:#a3b2d6; --sun:#ffc46b; --deep:#8fb0ff; --card:#17223f; --line:#2c3d6b;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--cloud);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.6;font-size:17px}
+.hero{background:linear-gradient(180deg,var(--sky),var(--cloud));padding:14vh 24px 12vh;min-height:78vh;display:flex;align-items:center}
+.wrap{max-width:760px;margin:0 auto;width:100%}
+h1{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:clamp(34px,8.5vw,68px);line-height:1.1;margin:0 0 24px;letter-spacing:-.02em;min-height:2.3em}
+.caret{display:inline-block;width:.07em;height:.95em;background:var(--sun);margin-left:.08em;vertical-align:-.1em;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{font-size:clamp(18px,3.4vw,22px);color:var(--muted);max-width:34em;margin:0}
+section{padding:72px 24px}
+h2{font-family:Unbounded,Manrope,sans-serif;font-weight:500;font-size:clamp(24px,5vw,34px);margin:0 0 28px;letter-spacing:-.01em}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.proj h3{font-family:Unbounded,Manrope,sans-serif;font-weight:500;font-size:22px;margin:0 0 6px}
+.status{display:inline-block;font-size:14px;font-weight:700;color:var(--ink);background:var(--sun);padding:3px 12px;border-radius:99px;margin-bottom:14px}
+.proj p{margin:0 0 14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{font-size:14px;border:1px solid var(--line);border-radius:99px;padding:3px 12px;color:var(--deep)}
+.more{margin-top:18px;color:var(--muted);font-size:15px}
+.goal{background:var(--sky)}
+.big{font-family:Unbounded,Manrope,sans-serif;font-weight:700;font-size:clamp(44px,13vw,104px);line-height:1;margin:0 0 20px;letter-spacing:-.03em}
+.big span{color:var(--deep)}
+.bar{height:22px;border-radius:99px;background:var(--cloud);border:1px solid var(--line);overflow:hidden}
+.fill{height:100%;width:2%;background:var(--sun);border-radius:99px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar-info{display:flex;justify-content:space-between;margin-top:10px;color:var(--muted);font-size:15px}
+.goal p.note{margin:26px 0 0;max-width:32em}
+footer{padding:36px 24px 48px;color:var(--muted);font-size:15px}
+.tt{display:inline-block;margin-top:28px;font-weight:700;font-size:17px;color:var(--ink);background:var(--sun);padding:12px 24px;border-radius:99px;text-decoration:none;transition:transform .2s}
+.tt:hover{transform:translateY(-2px)}
+footer a{color:var(--deep);font-weight:700}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.caret{animation:none}.fill{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1 id="hi" aria-label="Привет, я Heaven.">&nbsp;</h1>
+    <p class="lead">Я занимаюсь вайб кодингом: описываю идею словами, а ИИ помогает превратить её в рабочий сайт.</p>
+    <a class="tt" href="https://www.tiktok.com/@heavenchik" target="_blank" rel="noopener">Мой TikTok @heavenchik</a>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Мои проекты</h2>
+    <article class="proj">
+      <span class="status">В работе</span>
+      <h3>Сайт для кофейни</h3>
+      <p>Анимированный сайт: вращающаяся 3D-чашка на старте, заголовок «Больше чем просто кофе» и анимированная кнопка меню.</p>
+      <ul class="tags"><li>Анимация</li><li>3D-чашка</li><li>Меню</li></ul>
+      <p class="more">Новые проекты появятся здесь.</p>
+    </article>
+  </div>
+</section>
+
+<section class="goal" id="goal">
+  <div class="wrap">
+    <h2>Моя цель</h2>
+    <p class="big">100<span>к</span></p>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Прогресс к цели"><div class="fill" id="fill"></div></div>
+    <div class="bar-info"><span>0</span><span>100 000</span></div>
+    <p class="note">Заработать 100 000 на вайб кодинге. Каждый новый проект — шаг к этой цифре.</p>
+  </div>
+</section>
+
+<footer><div class="wrap">Heaven · вайб кодинг · <a href="https://www.tiktok.com/@heavenchik" target="_blank" rel="noopener">TikTok</a></div></footer>
+
+<script>
+(function(){
+  var text='Привет, я Heaven.';
+  var el=document.getElementById('hi');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){el.textContent=text;}
+  else{
+    var i=0;el.innerHTML='<span id="t"></span><span class="caret"></span>';
+    var t=document.getElementById('t');
+    (function type(){ if(i<=text.length){t.textContent=text.slice(0,i++);setTimeout(type,70);} })();
+  }
+})();
+</script>
+</body>
+</html>
